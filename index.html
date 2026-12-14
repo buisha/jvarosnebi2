@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#020503">
+
+    <title>ჯვაროსნული ლაშქრობები</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+Georgian:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="stage" id="stage">
+
+    <header class="header">
+
+        <a class="logo" href="#">
+            <span>✠</span>
+            <span data-ui="brand">ჯვაროსნული ლაშქრობები</span>
+            <small data-ui="brandSub">ისტორიული პროექტი</small>
+        </a>
+
+        <nav class="navigation">
+            <button data-index="0" class="nav-link active" data-ui="nav0">შესავალი</button>
+            <button data-index="1" class="nav-link" data-ui="nav1">I–II</button>
+            <button data-index="2" class="nav-link" data-ui="nav2">III–IV</button>
+            <button data-index="3" class="nav-link" data-ui="nav3">V–VI</button>
+            <button data-index="4" class="nav-link" data-ui="nav4">VII–VIII</button>
+        </nav>
+
+        <div class="header-actions">
+
+            <div class="language-box">
+                <span>◎</span>
+                <select id="languageSelect" aria-label="ენის არჩევა">
+                    <option value="ka">ქართული</option>
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="zh">中文</option>
+                    <option value="ja">日本語</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+
+            <button class="presentation-btn" id="fullscreenBtn" data-ui="presentation">
+                პრეზენტაცია ↗
+            </button>
+
+        </div>
+    </header>
+
+
+    <main class="presentation" id="presentation">
+
+        <section class="slide active"></section>
+        <section class="slide"></section>
+        <section class="slide"></section>
+        <section class="slide"></section>
+        <section class="slide"></section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <button id="prevBtn" class="control-btn" data-ui="previous">
+            ← წინა
+        </button>
+
+        <div class="progress">
+
+            <span id="currentSlide">01</span>
+
+            <div class="progress-line">
+                <div id="progressBar"></div>
+            </div>
+
+            <span>05</span>
+
+        </div>
+
+        <button id="nextBtn" class="control-btn" data-ui="next">
+            შემდეგი →
+        </button>
+
+    </footer>
+
+
+    <button id="exitFullscreenBtn" class="exit-fullscreen" data-ui="exit">
+        ✕ პრეზენტაციიდან გამოსვლა
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
